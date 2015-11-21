@@ -16,11 +16,11 @@ When you just want to make it fast & hear about technology: use webgl.  Or, you 
 
 What about multiple animations at the same time?
 d3.timer only computes as fast as it can, it may look choppy because it's trying not to choke
-Avoid concurrent animation by bundling them in groups or sequencing animations (note - sequencing can also improve cognition). Replace transitions with css transitions, which uses hardware acceleration and is fast e.g. using [famous] (http://famous.org/), but then you lose the d3 functionality for this. Re-layout in the browser is expensive. Transitioning pixels within a canvas is fast, but transitioning divs in the browser is slow. You can load more data in the background so that is renders when needed. 
+Avoid concurrent animation by bundling them in groups or sequencing animations (note - sequencing can also improve cognition). Replace transitions with css transitions, which uses hardware acceleration and is fast e.g. using [famous] (http://famous.org/), but then you lose the d3 functionality for this. Re-layout in the browser is expensive. Transitioning pixels within a canvas is fast, but transitioning divs in the browser is slow. You can load more data in the background so that is renders when needed. Also, you can use tricks, such as an animated GIF as a placeholder while you are computing things. You can also distract the user while the computational work is happening.
 
 ----
 chunk the data loading and chunk the rendering
-if there are too many datapoints,the problem is loading and refreshing the datapoints
+if there are too many data points,the problem is loading and refreshing the data points
 - kai chang wrote a library to chunk the rendering: https://github.com/biovisualize/render-slicer
 - another library for loading data in chunks: http://papaparse.com/
 
