@@ -59,4 +59,6 @@ Annotation doesn't have to be text.  Example: Victor Powell's PCA where the circ
 
 Outcomes: components for D3 (teams to meet in the future), integration with blocks, list of good examples, writing down requirements. 
 
-Split into two groups to talk about requirements for tools to help with user annotation or storytelling annotation. 
+useful: d3 jetpack.
+
+Split into two groups to talk about requirements for tools to help with user annotation or storytelling annotation. TODO: Links to notes.
