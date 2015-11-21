@@ -7,8 +7,9 @@
 + traditional way to update might be to replace an array, while with streaming, you likely only change some elements
 + choosing a proper update interval is important and can be domain specific
 + streaming data can give a sense of the 'velocity' of how things are changing in a visualization
-+ practical applications: managing high traffic in a facility
++ practical applications: managing high traffic in a facility, development/ops deployment feedback, groups of people who need to see something happening together, 
 + overhead of garbage collection can be a problem if updates/mutations are frequent
++ batching updates needs to be explored for efficiency - especially for server data sending load, summaries of data over time periods.
 
 ## Resources
 + ImmutableJS https://facebook.github.io/immutable-js/ can be useful, but overhead can be costly.
