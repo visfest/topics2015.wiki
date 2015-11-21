@@ -5,7 +5,7 @@ Let's capture our learnings, discussions and shared resources here for future us
 
 ### Session 1
 [A - D3 + React](https://github.com/visfest/topics2015/wiki/Session-1A:-D3---React)  
-[B - Foundational vis for rapid development](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[B - Foundational vis for rapid development](https://github.com/visfest/topics2015/wiki/B:-Foundational-vis-for-rapid-development)  
 [C - Create visualizations together](https://github.com/visfest/topics2015/wiki/Session-1C:-Create-Visualizations-Together)  
 
 ### Session 2
