@@ -38,3 +38,7 @@ Core things of games: score, competition, social, goals, narrative, feedback, st
 Learn from games to data viz: fog of war, point of view, isometric perspective, ...
 
 Role of failure/learning curve -> how do you make that work (that the struggle is worth it, important, and feels good).  Curated narrative?
+
+Many games - very defined goal.  Minecraft & Sims where the goal is undefined. 
+
+Do you experience the game, or you watch others play? 
