@@ -35,7 +35,7 @@ Teaching being recategorized as a social thing. D3 as a primordial tool for that
 
 Core things of games: score, competition, social, goals, narrative, feedback, status.  Many are actually simple.
 
-Learn from games to data viz: fog of war, point of view, isometric perspective, icons (?)...
+Learn from games to data viz: fog of war, point of view, isometric perspective, icons (?), minimaps as detail & overview.
 
 Role of failure/learning curve -> how do you make that work (that the struggle is worth it, important, and feels good).  Curated narrative?
 
@@ -44,3 +44,5 @@ Many games - very defined goal.  Minecraft & Sims where the goal is undefined.
 Do you experience the game, or you watch others play? 
 
 Augmenting user interfaces -> give you a view of the state of the game. "If the view makes you better at Starcraft, it's got to be good".  League of Legends example from Kai.  Map control is critical to that game. Visualizations can guide game decisions. 
+
+Frustration -> a sign of learning.  So rewarding when you get through.  Clear goals & immediate feedback (farmville is so successful, also RPGs - a glorified progress bar).  
