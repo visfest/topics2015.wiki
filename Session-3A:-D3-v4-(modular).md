@@ -23,7 +23,12 @@ Besides concatenating files together, you can make a precise custom build using 
 
 Note that if people still have d3 cached in their browser, it will still load faster than any minified d3 custom d3 build.
 
+"ES6" is really just ES5 plus the ES6 module system, which is the import and export statements.
+
+index.js file is at the top level of each module, containing export statements. The index.js takes care of exporting the symbols so that you don't have to memorize the exact path of the symbols that are exported.
+
 ## Resources
 github.com/d3: self-contained and independent modules
+http://rollupjs.org/
 
 ## Outcomes
