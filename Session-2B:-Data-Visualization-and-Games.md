@@ -14,6 +14,8 @@ Interesting ways to show data: visualization built onto character models in the 
 * [satellite.js](https://github.com/shashwatak/satellite-js)
 * [Satellite Ground Tracks example](http://bl.ocks.org/syntagmatic/6c149c08fc9cde682635)
 
+![KSP Map View](http://blog.asgaard.co.uk/assets/img/2013-08-27/kerbal-map-view.jpg)
+
 ---
 what is the role of 3D?  
 
