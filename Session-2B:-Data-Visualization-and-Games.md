@@ -45,6 +45,6 @@ Do you experience the game, or you watch others play?
 
 Augmenting user interfaces -> give you a view of the state of the game. "If the view makes you better at Starcraft, it's got to be good".  League of Legends example from Kai.  Map control is critical to that game. Visualizations can guide game decisions. 
 
-![League of Legends Position Heatmap](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwjjqJWXrqLJAhVONogKHRx4CEcQjRwIBw&url=http%3A%2F%2Fgridpaper-maps.tumblr.com%2Fpost%2F106621754619%2Fleague-of-legends-summoners-rift-heatmap&bvm=bv.108194040,d.cGU&psig=AFQjCNFuovvg2eSv-vE0Xgp21l6hcJayFQ&ust=1448222437626274)
+![League of Legends Position Heatmap](http://41.media.tumblr.com/22d97cc36711dd6023b2c966b794c936/tumblr_nheob0OO8s1u63bxgo1_500.png)
 
 Frustration -> a sign of learning.  So rewarding when you get through.  Clear goals & immediate feedback (farmville is so successful, also RPGs - a glorified progress bar).  
