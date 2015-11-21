@@ -8,5 +8,5 @@ Explaining the algorithm behind the [Force-in-a-box example](http://bl.ocks.org/
 * relaxes the links between the clusters
 
 ## Resources
-
+[netClustering community detection algorithm ](https://github.com/john-guerra/netClusteringJs)
 ## Outcomes
