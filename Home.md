@@ -11,7 +11,7 @@ Let's capture our learnings, discussions and shared resources here for future us
 ### Session 2
 [A - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
 [B - Data Visualization and Games](https://github.com/visfest/topics2015/wiki/Session-2B:-Data-Visualization-and-Games)  
-[C - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[C - Higher Level Visualization Abstractions](https://github.com/visfest/topics2015/wiki/Session-2C:-Chiasm-Project)  
 
 ### Session 3
 [A - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
