@@ -27,5 +27,7 @@ Data viz as viz, but also as a controller.
 
 The role of "flow": (1) skills vs challenge match, (2) clear goals & immediate feedback
 
-What's the border between simulation (peers?) & game (teaching?)
+What's the border between simulation (peers?) & game (teaching?).  What's the border: ability to compete?  Clear goals?  Share your score - know how far you're doing.  Can still be social just by having a high score or range of scores.  
+
+
 
