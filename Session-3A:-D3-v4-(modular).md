@@ -40,7 +40,7 @@ Because d3.v4 is in a new github repo but may address issues in the mbostock/d3 
 
 
 ## Resources
-github.com/d3: self-contained and independent modules
-http://rollupjs.org/
+[d3 as a github org](https://github.com/d3): self-contained and independent modules
+[rollup.js](http://rollupjs.org/)
 
 ## Outcomes
