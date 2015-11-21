@@ -11,7 +11,7 @@
 + overhead of garbage collection can be a problem if updates/mutations are frequent
 
 ## Resources
-+ ImmutableJS https://facebook.github.io/immutable-js/
++ ImmutableJS https://facebook.github.io/immutable-js/ can be useful, but overhead can be costly.
 + [Fun with D3.js: Data Visualization Eye Candy with Streaming JSON[]](http://www.developer.com/java/fun-with-d3.js-data-visualization-eye-candy-with-streaming-json.html)
 + [D3 Bubble Chart with PubNub Live JSON Demo](https://github.com/pubnub/d3-bubble)
 
