@@ -32,3 +32,7 @@ What's the border between simulation (peers?) & game (teaching?).  What's the bo
 Lewis shows example of templating from bus-bunching, so you can start with a great illustration & incorporate that. 
 
 Teaching being recategorized as a social thing. D3 as a primordial tool for that.
+
+Core things of games: score, competition, social, goals, narrative, feedback, status.  Many are actually simple.
+
+Learn from games to data viz: fog of war, point of view, isometric perspective, ...
