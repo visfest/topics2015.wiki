@@ -7,6 +7,7 @@
 + traditional way to update might be to replace an array, while with streaming, you likely only change some elements
 + choosing a proper update interval is important and can be domain specific
 + streaming data can give a sense of the 'velocity' of how things are changing in a visualization
++ practical applications: managing high traffic in a facility
 
 ## Resources
 
