@@ -31,6 +31,14 @@ There may be some differences in the name of the modules (e.g. d3.shape vs d3_sh
 
 For d3.v4 development, changes should happen to individual modules and should include any corresponding changes to documentation.
 
+Because d3.v4 is in a new github repo but may address issues in the mbostock/d3 repo, it is important to cross reference the issues. 
+
+### Other features in the new release
+* D3 supports a canvas option as an output rendering mode.
+* A symbolic way of referencing things rather than just using strings.
+* Layouts wrap the input data rather than mutating it.
+
+
 ## Resources
 github.com/d3: self-contained and independent modules
 http://rollupjs.org/
