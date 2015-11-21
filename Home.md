@@ -19,7 +19,7 @@ Let's capture our learnings, discussions and shared resources here for future us
 [C - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
 
 ### Session 4
-[A - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[A - So you want to do vis for a living?](https://github.com/visfest/topics2015/wiki/Session-4A:-So-you-want-to-do-vis-for-a-living%3F)  
 [B - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
 [C - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
 
