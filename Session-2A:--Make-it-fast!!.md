@@ -6,3 +6,11 @@ Assumptions
 
 d3 isn't only on svg -- you can also do canvas stuff. 
 core d3 is really about binding data to the DOM and then using the enter(),update(),exit() pattern.
+
+
+----
+really fast: acceleration at the hardware level, which is webGL for now. 
+
+Another example to look to what video games do: shadow dom/virtual dom & try to be smart to how to apply it. You can also do this with canvas - build on an offline canvas, and then put it up.  
+
+When you just want to make it fast & hear about technology: use webgl.  Or, you can just use parts of D3 that don't need the DOM.  Layouts & computations & scales.  Then use webGL for the rendering.  (note - this seems to be a theme: to use D3 to set things up, and something else to render).  
