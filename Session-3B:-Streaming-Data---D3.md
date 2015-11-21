@@ -11,7 +11,7 @@
 
 ## Resources
 + ImmutableJS https://facebook.github.io/immutable-js/
-+ Fun with D3.js: Data Visualization Eye Candy with Streaming JSON[http://www.developer.com/java/fun-with-d3.js-data-visualization-eye-candy-with-streaming-json.html]
++ [Fun with D3.js: Data Visualization Eye Candy with Streaming JSON[]](http://www.developer.com/java/fun-with-d3.js-data-visualization-eye-candy-with-streaming-json.html)
 
 ## Examples
 +
