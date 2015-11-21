@@ -10,8 +10,8 @@ Interesting ways to show data: visualization built onto character models in the 
 ---
 ... Kai speaking...
 
-game: [Kerbal Space Program](https://kerbalspaceprogram.com/en/)
-[satellite.js](https://github.com/shashwatak/satellite-js)
+* [Kerbal Space Program](https://kerbalspaceprogram.com/en/)
+* [satellite.js](https://github.com/shashwatak/satellite-js)
 
 ---
 what is the role of 3D?  
