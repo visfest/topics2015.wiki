@@ -10,7 +10,7 @@ Interesting ways to show data: visualization built onto character models in the 
 ---
 ... Kai speaking...
 
-game: kerbal (spelling?)
+game: [Kerbal Space Program](https://kerbalspaceprogram.com/en/) (spelling?)
 satellite.js
 
 ---
