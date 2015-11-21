@@ -4,6 +4,10 @@ What is react? It's a way of grouping components, so that you can share componen
 ## Notes
 What do you use React for?
 
+d3's enter, update exit pattern is great but hard to manage when dealing with many updates, with React you can have React manage the updates.
+
+
+
 ## Resources
 
 ## Outcomes
