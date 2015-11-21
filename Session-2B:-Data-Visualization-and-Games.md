@@ -24,3 +24,8 @@ D3 not really designed as a game engine.  Good for 2-d simple games.
 simulations - not really games - but some similar principles. 
 
 Data viz as viz, but also as a controller.   
+
+The role of "flow": (1) skills vs challenge match, (2) clear goals & immediate feedback
+
+What's the border between simulation (peers?) & game (teaching?)
+
