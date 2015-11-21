@@ -56,3 +56,4 @@ Examples: palantir has annotation management -> annotation is a first class thin
 
 Annotation doesn't have to be text.  Example: Victor Powell's PCA where the circles would pulse to let you know you could interact with them. Another example: Parable of Polygons - triangles/squares animate softly to let you know you can interact. 
 
+Outcomes: components for D3 (teams to meet in the future), integration with blocks, list of interesting examples. 
