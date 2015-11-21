@@ -11,6 +11,7 @@
 + overhead of garbage collection can be a problem if updates/mutations are frequent
 + batching updates needs to be explored for efficiency - especially for server data sending load, summaries of data over time periods.
 + update ticks and different browsers can often create unexpected bugs
++ svg rendering can be expensive and sometimes not practical for many nodes
 
 ## Thoughts
 + You may be presenting data in real-time, but what is the possible reaction time for someone to consume that information and respond?
