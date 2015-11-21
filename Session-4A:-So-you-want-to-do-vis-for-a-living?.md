@@ -1,0 +1,1 @@
+# Session 4A: So you want to do vis for a living?
