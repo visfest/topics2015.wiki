@@ -6,6 +6,7 @@
 + Use the same method for updating from streaming or rest
 + traditional way to update might be to replace an array, while with streaming, you likely only change some elements
 + choosing a proper update interval is important and can be domain specific
++ streaming data can give a sense of the 'velocity' of how things are changing in a visualization
 
 ## Resources
 
