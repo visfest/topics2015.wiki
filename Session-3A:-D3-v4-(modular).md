@@ -29,6 +29,8 @@ index.js file is at the top level of each module, containing export statements. 
 
 There may be some differences in the name of the modules (e.g. d3.shape vs d3_shape) depending on whether you're using the default build or a custom build due to the need for backward browser compatibility since ES6 is involved and old browsers don't support that.
 
+For d3.v4 development, changes should happen to individual modules and should include any corresponding changes to documentation.
+
 ## Resources
 github.com/d3: self-contained and independent modules
 http://rollupjs.org/
