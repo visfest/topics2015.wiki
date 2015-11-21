@@ -16,4 +16,10 @@ Another example to look to what video games do: shadow dom/virtual dom & try to 
 When you just want to make it fast & hear about technology: use webgl.  Or, you can just use parts of D3 that don't need the DOM.  Layouts & computations & scales.  Then use webGL for the rendering.  (note - this seems to be a theme: to use D3 to set things up, and something else to render).  
 
 ----
-chunk the data loading and chunk the (?)... 
+chunk the data loading and chunk the rendering
+if there are too many datapoints,the problem is loading and refreshing the datapoints
+- kai chang wrote a library to chunk the rendering: https://github.com/biovisualize/render-slicer
+- another library for loading data in chunks: http://papaparse.com/
+
+what is WebGL and why is it fast?
+a broswer can only do one thing at a time. webgl allows you to control the gpu and do many tasks at the same time and then give a response back.
