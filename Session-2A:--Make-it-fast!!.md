@@ -13,7 +13,11 @@ really fast: acceleration at the hardware level, which is webGL for now.
 
 Another example to look to what video games do: shadow dom/virtual dom & try to be smart to how to apply it. You can also do this with canvas - build on an offline canvas, and then put it up.  
 
-When you just want to make it fast & hear about technology: use webgl.  Or, you can just use parts of D3 that don't need the DOM.  Layouts & computations & scales.  Then use webGL for the rendering.  (note - this seems to be a theme: to use D3 to set things up, and something else to render).  
+When you just want to make it fast & hear about technology: use webgl.  Or, you can just use parts of D3 that don't need the DOM.  Layouts & computations & scales.  Then use webGL for the rendering.  (note - this seems to be a theme: to use D3 to set things up, and something else to render).  There is no bridge between d3 and webGL except for x3dom http://www.x3dom.org/
+
+What about multiple animations at the same time?
+d3.timer only computes as fast as it can, it may look choppy because it's trying not to choke
+Avoid concurrent animation by bundling them in groups or sequencing animations (note - sequencing can also improve cognition). Replace transitions with css transitions, which uses hardware acceleration and is fast e.g. using famous, but then you lose the d3 functionality for this.
 
 ----
 chunk the data loading and chunk the rendering
