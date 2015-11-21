@@ -48,3 +48,5 @@ Augmenting user interfaces -> give you a view of the state of the game. "If the 
 ![League of Legends Position Heatmap](http://41.media.tumblr.com/22d97cc36711dd6023b2c966b794c936/tumblr_nheob0OO8s1u63bxgo1_500.png)
 
 Frustration -> a sign of learning.  So rewarding when you get through.  Clear goals & immediate feedback (farmville is so successful, also RPGs - a glorified progress bar).  
+
+Learn from games that context matters.  What others might see as chart junk could be instead context. If a game was just it's bare essential game mechanics, most games wouldn't be fun. 
