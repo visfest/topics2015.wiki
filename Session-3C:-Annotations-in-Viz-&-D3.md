@@ -44,16 +44,17 @@ on commenting:
   * people have left comments on gist, but I don't notice that they're there (talk to Ian!)
   * in our space, critiquing is really hard -> everybody can agree with the extreme things (no 3-d bar charts) - but how do you ask for and give meaningful critique. Or, if somebody has questions about why, how do you have that conversation w/ the block. (what about multiple owners of a blockbuilder)
   * difficult if what your'e commenting on is the interaction 
+  * storage - taking responsibility - some services: disquis & firebase
 
 how do you annotation things that are interactive - how do things in a viz tell you that they are interactive
 
 Barrier to annotations are that they are hard & lots of work. Same problem Susie ran into with the legend.  Interested in building something like that for annotations. 
 
-(1) Annotations as part of visualization
-(2) Annotations as something outside of the viz, so you need storage, etc
+(1) Annotations as part of visualization (storytelling -> author created)
+(2) Annotations as something outside of the viz (user created annotation), so you need storage, etc
 
 Examples: palantir has annotation management -> annotation is a first class thing
 
 Annotation doesn't have to be text.  Example: Victor Powell's PCA where the circles would pulse to let you know you could interact with them. Another example: Parable of Polygons - triangles/squares animate softly to let you know you can interact. 
 
-Outcomes: components for D3 (teams to meet in the future), integration with blocks, list of interesting examples. 
+Outcomes: components for D3 (teams to meet in the future), integration with blocks, list of good examples...
