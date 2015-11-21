@@ -21,6 +21,8 @@ Both the code and the release cycle are decoupled. Mike is planning on writing a
 A new way to make a custom build that contains only the code that you need.
 Besides concatenating files together, you can make a precise custom build using a tool called rollup.js (like browserfy or webpack) which also understands the syntax tree and only includes the code that you're using. A rollup build would only contain a portion of a module. 
 
+Note that if people still have d3 cached in their browser, it will still load faster than any minified d3 custom d3 build.
+
 ## Resources
 github.com/d3: self-contained and independent modules
 
