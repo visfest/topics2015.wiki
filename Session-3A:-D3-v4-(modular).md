@@ -12,7 +12,7 @@ Version 3.4 is a major new release, and is not backward compatible with prior re
 * the main goal is to make it easier for people who want to learn or contribute to d3
 * to set a standard way for people to create plugins for d3
 
-Components exist in separate repository in github. (d3 is now a github org.) Each module has its own readme with a real world example, plus the API reference for just that module.
+Components exist in separate repository in github. (d3 is now a github org.) Each module has its own readme with a real world example, plus the API reference for just that module. each will also have its own zip file for download. 
 
 There will still be a default build of d3.v4 (d3.v4.js) which will represent a concatenation of all of the modules that go into the d3 build.
 
