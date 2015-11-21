@@ -20,7 +20,7 @@ Some common ideas between the projects, namely having a definitive state in JSON
 There is a Chiasm component called links that has a simple domain specific language that can define linking behavior. Look for `links:` in the config json of [this example's index.html](http://bl.ocks.org/curran/a479b91bba14d633487e)
 
 #### Is there an end-to-end workflow for going from CSV to Chiasm vis?
-Want to leverage the blocks idea, Chiasm has a boiler plate block that has the bare minimum. There are also lots of examples 
+Want to leverage the blocks idea, Chiasm has a boiler plate block that has the bare minimum. There are also lots of examples [in blocks](http://bl.ocks.org/curran) as well.
 
 ## Resources
 
