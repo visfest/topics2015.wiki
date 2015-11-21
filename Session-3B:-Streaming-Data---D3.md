@@ -8,10 +8,12 @@
 + choosing a proper update interval is important and can be domain specific
 + streaming data can give a sense of the 'velocity' of how things are changing in a visualization
 + practical applications: managing high traffic in a facility
++ overhead of garbage collection can be a problem if updates/mutations are frequent
 
 ## Resources
 + ImmutableJS https://facebook.github.io/immutable-js/
 + [Fun with D3.js: Data Visualization Eye Candy with Streaming JSON[]](http://www.developer.com/java/fun-with-d3.js-data-visualization-eye-candy-with-streaming-json.html)
++ [D3 Bubble Chart with PubNub Live JSON Demo](https://github.com/pubnub/d3-bubble)
 
 ## Examples
 +
