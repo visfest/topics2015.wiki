@@ -16,7 +16,7 @@ When you just want to make it fast & hear about technology: use webgl.  Or, you 
 
 What about multiple animations at the same time?
 d3.timer only computes as fast as it can, it may look choppy because it's trying not to choke
-Avoid concurrent animation by bundling them in groups or sequencing animations (note - sequencing can also improve cognition). Replace transitions with css transitions, which uses hardware acceleration and is fast e.g. using [famous] (http://famous.org/), but then you lose the d3 functionality for this. Re-layout in the browser is expensive. Transitioning pixels within a canvas is fast, but transitioning divs in the browser is slow.
+Avoid concurrent animation by bundling them in groups or sequencing animations (note - sequencing can also improve cognition). Replace transitions with css transitions, which uses hardware acceleration and is fast e.g. using [famous] (http://famous.org/), but then you lose the d3 functionality for this. Re-layout in the browser is expensive. Transitioning pixels within a canvas is fast, but transitioning divs in the browser is slow. You can load more data in the background so that is renders when needed. 
 
 ----
 chunk the data loading and chunk the rendering
