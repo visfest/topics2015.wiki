@@ -20,8 +20,8 @@ Let's capture our learnings, discussions and shared resources here for future us
 
 ### Session 4
 [A - So you want to do vis for a living?](https://github.com/visfest/topics2015/wiki/Session-4A:-So-you-want-to-do-vis-for-a-living%3F)  
-[B - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
-[C - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[B - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)
+[C - Force in a box](https://github.com/visfest/topics2015/wiki/Force-in-a-box)    
 
 ### Session 5
 [A - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
