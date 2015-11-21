@@ -20,5 +20,7 @@ Tried making a game w/ D3, but ran into problems with hundreds/thousands of part
 
 D3 not really designed as a game engine.  Good for 2-d simple games.
 
-simulations - not really games - but some similar principles.  
+simulations - not really games - but some similar principles. 
+
+Data viz as viz, but also as a controller.   
 
