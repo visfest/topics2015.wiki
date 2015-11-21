@@ -5,3 +5,4 @@ Interesting ways to show data: visualization built onto character models in the 
 
 * Deadspace - diagetic lifebars/interfaces
 * Civilization - "spreadsheet games", optimizing resources
+* Isomorphic map layouts - [Bus bunching](http://setosa.io/bus/)
