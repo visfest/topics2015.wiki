@@ -15,7 +15,7 @@ Let's capture our learnings, discussions and shared resources here for future us
 
 ### Session 3
 [A - D3 v4 (modular)](https://github.com/visfest/topics2015/wiki/Session 3A: D3 v4 (modular))  
-[B - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[B - Streaming Data + D3](https://github.com/visfest/topics2015/wiki/Session-3B:-Streaming-Data---D3)  
 [C - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
 
 ### Session 4
