@@ -43,4 +43,4 @@ Many games - very defined goal.  Minecraft & Sims where the goal is undefined.
 
 Do you experience the game, or you watch others play? 
 
-Augmenting user interfaces -> give you a view of the state of the game. "If the view makes you better at Starcraft, it's got to be good".  League of Legends example from Kai.
+Augmenting user interfaces -> give you a view of the state of the game. "If the view makes you better at Starcraft, it's got to be good".  League of Legends example from Kai.  Map control is critical to that game. Visualizations can guide game decisions. 
