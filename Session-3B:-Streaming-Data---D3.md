@@ -10,6 +10,7 @@
 + practical applications: managing high traffic in a facility, development/ops deployment feedback, groups of people who need to see something happening together
 + overhead of garbage collection can be a problem if updates/mutations are frequent
 + batching updates needs to be explored for efficiency - especially for server data sending load, summaries of data over time periods.
++ update ticks and different browsers can often create unexpected bugs
 
 ## Thoughts
 + You may be presenting data in real-time, but what is the possible reaction time for someone to consume that information and respond?
@@ -21,3 +22,6 @@
 ## Examples
 + [Fun with D3.js: Data Visualization Eye Candy with Streaming JSON[]](http://www.developer.com/java/fun-with-d3.js-data-visualization-eye-candy-with-streaming-json.html)
 
+## No link demos
++ conversations on twitter, people who are talking about a topic and how they are related
++ realtime views of customer usage of an app 
