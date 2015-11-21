@@ -1,1 +1,4 @@
 # Session 2B: Data Visualization and Games
+
+## Notes
+Interesting ways to show data: visualization built onto character models in the game world.
