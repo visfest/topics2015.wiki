@@ -9,7 +9,7 @@ Let's capture our learnings, discussions and shared resources here for future us
 [C - Create visualizations together](https://github.com/visfest/topics2015/wiki/Session-1C:-Create-Visualizations-Together)  
 
 ### Session 2
-[A - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[A - Make it fast!!](https://github.com/visfest/topics2015/wiki/Session-2A:--Make-it-fast!!)  
 [B - Data Visualization and Games](https://github.com/visfest/topics2015/wiki/Session-2B:-Data-Visualization-and-Games)  
 [C - Higher Level Visualization Abstractions](https://github.com/visfest/topics2015/wiki/Session-2C:-Chiasm-Project)  
 
