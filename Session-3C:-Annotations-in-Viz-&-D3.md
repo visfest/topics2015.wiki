@@ -32,4 +32,7 @@ Look to things like Google Maps, Open Street View, etc.  What do other's do?
 
 Using people to derive information. Example: recaptia & a library example from Susie.  The annotations people write can become the real data.  
 
-Example: Rap Genius. Many companies have tried to crowd source annotations - this is an interesting example. Rap Genius: it's an interpretation of an abstract layer. Some will be way off-base. There is a level of accuracy, even if it's not totally right/wrong. There is a gatekeeper. --> Is it necessary to have a hierarchy in the annotation community?  Ex: Stack Overflow & Wikipedia. 
+Example: Rap Genius. Many companies have tried to crowd source annotations - this is an interesting example. Rap Genius: it's an interpretation of an abstract layer. Some will be way off-base. There is a level of accuracy, even if it's not totally right/wrong. There is a gatekeeper. --> Is it necessary to have a hierarchy in the annotation community?  Ex: Stack Overflow & Wikipedia. If you are crowd-sourcing, how are you aware of the voices that you don't get. Ex Wikipedia. But, there are ways to get around (Wikipedia in-person-a-thons). 
+
+####What are the challenges you've run into in adding annotations
+[missed this one]
