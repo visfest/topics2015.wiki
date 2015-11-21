@@ -10,8 +10,8 @@ Interesting ways to show data: visualization built onto character models in the 
 ---
 ... Kai speaking...
 
-game: [Kerbal Space Program](https://kerbalspaceprogram.com/en/) (spelling?)
-satellite.js
+game: [Kerbal Space Program](https://kerbalspaceprogram.com/en/)
+[satellite.js](https://github.com/shashwatak/satellite-js)
 
 ---
 what is the role of 3D?  
@@ -23,4 +23,3 @@ D3 not really designed as a game engine.  Good for 2-d simple games.
 simulations - not really games - but some similar principles. 
 
 Data viz as viz, but also as a controller.   
-
