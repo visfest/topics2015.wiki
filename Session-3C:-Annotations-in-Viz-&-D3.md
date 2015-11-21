@@ -20,3 +20,16 @@ With D3 - bind an annotation to a visual element or data point.  Or bind to a st
 
 Great talk by Adam Pierce at Bloomberg (not sure if recorded). Render visualization as SVG, go to illustrator, add annotation exactly where they want it, then put back in. 
 
+Annotation as a challenge around getting the right collaboration between automation & humans. 
+
+Showing you what others have done, could be interesting. In the pixel space... or the dataspace.  
+
+You draw it - show others have same misconceptions as you (or different).
+
+Veritasium example [zan to do: post link & explanation]
+
+Look to things like Google Maps, Open Street View, etc.  What do other's do?  
+
+Using people to derive information. Example: recaptia & a library example from Susie.  The annotations people write can become the real data.  
+
+Example: Rap Genius. Many companies have tried to crowd source annotations - this is an interesting example. Rap Genius: it's an interpretation of an abstract layer. Some will be way off-base. There is a level of accuracy, even if it's not totally right/wrong. There is a gatekeeper. --> Is it necessary to have a hierarchy in the annotation community?  Ex: Stack Overflow & Wikipedia. 
