@@ -6,3 +6,17 @@ Interesting ways to show data: visualization built onto character models in the 
 * Deadspace - diagetic lifebars/interfaces
 * Civilization - "spreadsheet games", optimizing resources
 * Isomorphic map layouts - [Bus bunching](http://setosa.io/bus/)
+
+---
+... Kai speaking...
+
+game: kerbal (spelling?)
+satellite.js
+
+---
+what is the role of 3D?  
+
+Tried making a game w/ D3, but ran into problems with hundreds/thousands of particular nodes. Ended up using Canvas instead. 
+
+D3 not really designed as a game engine.  Good for 2-d simple games.
+
