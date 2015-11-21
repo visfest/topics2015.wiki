@@ -33,3 +33,10 @@ you can manipulate the data to reduce the number of data points
 - slicing
 
 Hadley Wickham wrote a great paper on binning data. (link tbd)
+
+
+---
+
+What about streaming data
+If you have control over your server, you can use web sockets. Another option is bacon(?)
+
