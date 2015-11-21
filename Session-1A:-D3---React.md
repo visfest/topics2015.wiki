@@ -23,5 +23,5 @@ Warning: need to careful because of react's virtual DOM
 
 
 ## Resources
-
+[Shirley Wu on On D3, React, and a little bit of Flux](https://medium.com/@sxywu/on-d3-react-and-a-little-bit-of-flux-88a226f328f3#.nyvvgt3l5)
 ## Outcomes
