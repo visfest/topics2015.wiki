@@ -5,12 +5,23 @@
 Version 3.4 is a major new release, and is not backward compatible with prior releases.
 
 ### Why modules?
-eliminate the parts you don't need for increased performance
-smaller decoupled pieces that easier to understand -- lowers the barrier for people who want to learn or contribute to d3.
+* currently d3 is monolithic
+* eliminate the parts you don't need for increased performance
+* decoupled for easier understanding
+* monolithic is hard to keep track of, hard to test, hard to contribute to
+* the main goal is to make it easier for people who want to learn or contribute to d3
+* to set a standard way for people to create plugins for d3
 
 Components exist in separate repository in github. (d3 is now a github org.) Each module has its own readme with a real world example, plus the API reference for just that module.
 
+There will still be a default build of d3.v4 (d3.v4.js) which will represent a concatenation of all of the modules that go into the d3 build.
+
+Both the code and the release cycle are decoupled. Mike is planning on writing a tutorial about how to write a plugin under this new structure.  Hello World d3 plugin would contain the starter template for creating a plugin.
+
+A new way to make a custom build that contains only the code that you need.
+Besides concatenating files together, you can make a precise custom build using a tool called rollup.js (like browserfy or webpack) which also understands the syntax tree and only includes the code that you're using. A rollup build would only contain a portion of a module. 
 
 ## Resources
+github.com/d3: self-contained and independent modules
 
 ## Outcomes
