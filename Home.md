@@ -14,7 +14,7 @@ Let's capture our learnings, discussions and shared resources here for future us
 [C - Higher Level Visualization Abstractions](https://github.com/visfest/topics2015/wiki/Session-2C:-Chiasm-Project)  
 
 ### Session 3
-[A - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[Session 3A: D3 v4 (modular)](https://github.com/visfest/topics2015/wiki/Session 3A: D3 v4 (modular))  
 [B - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
 [C - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
 
