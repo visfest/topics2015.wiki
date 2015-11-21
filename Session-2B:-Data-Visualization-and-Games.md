@@ -27,7 +27,8 @@ Data viz as viz, but also as a controller.
 
 The role of "flow": (1) skills vs challenge match, (2) clear goals & immediate feedback
 
-What's the border between simulation (peers?) & game (teaching?).  What's the border: ability to compete?  Clear goals?  Share your score - know how far you're doing.  Can still be social just by having a high score or range of scores.  
+What's the border between simulation (peers?) & game (teaching?).  What's the border: ability to compete?  Clear goals?  Share your score - know how far you're doing.  Can still be social just by having a high score or range of scores.  Measuring your progress.
 
+Lewis shows example of templating from bus-bunching, so you can start with a great illustration & incorporate that. 
 
-
+Teaching being recategorized as a social thing. D3 as a primordial tool for that.
