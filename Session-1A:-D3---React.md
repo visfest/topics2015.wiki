@@ -8,7 +8,7 @@ d3's enter, update exit pattern is great but hard to manage when dealing with ma
 
 React is good for large code bases. 
 
-Miles' (@milroc) d3 + x framework comparison block: http://bl.ocks.org/milroc/d22bbf92231876505e5d
+Miles' ([@milroc](https://twitter.com/milr0c)) d3 + x framework comparison block: http://bl.ocks.org/milroc/d22bbf92231876505e5d
 
 ### How to make react work with d3
 
