@@ -38,5 +38,5 @@ you can manipulate the data to reduce the number of data points
 ---
 
 What about streaming data
-If you have control over your server, you can use web sockets. Another option is bacon(?)
+If you have control over your server, you can use web sockets. Another option is [bacon.js](https://baconjs.github.io/)
 
