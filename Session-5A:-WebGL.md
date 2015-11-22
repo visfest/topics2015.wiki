@@ -9,3 +9,7 @@ WebGL is a technology to program on the GPU. The advantages are that GPU can pro
 Shaders are one of the features to describe functions that decides the values of each pixels in parallel. Here's a book on shaders http://patriciogonzalezvivo.com/2015/thebookofshaders/
 
 Pixi.js is a very simple and powerful multi-target renderer for WebGL with a canvas fallback http://www.pixijs.com/
+
+Processing (the Java version) has a very simple API for building quick 3D graphics on OpenGL https://processing.org/ it can also be compiled for Android. The community is working on a rewrite of the js version called p5.js http://p5js.org/ that will have the 3D API too at some point. So learning Processing could be a good investment.
+
+Mapbox.gl is a very nice map framework using WebGL for tiles and features. https://www.mapbox.com/blog/mapbox-gl/
