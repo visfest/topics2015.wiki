@@ -27,3 +27,4 @@
 ## Resources
 
 * [Awesome Public Datasets](https://github.com/caesar0301/awesome-public-datasets)
+* [Design Study Methodology](http://www.cs.ubc.ca/labs/imager/tr/2012/dsm/)
