@@ -25,5 +25,5 @@ Let's capture our learnings, discussions and shared resources here for future us
 
 ### Session 5
 [A - WebGL](https://github.com/visfest/topics2015/wiki/Session-5A:-WebGL)  
-[B - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
-[C - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[B - Storytelling with Data Viz](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[C - Creating Data Products](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
