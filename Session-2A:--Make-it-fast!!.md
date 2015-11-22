@@ -21,7 +21,7 @@ Avoid concurrent animation by bundling them in groups or sequencing animations (
 ----
 chunk the data loading and chunk the rendering
 if there are too many data points,the problem is loading and refreshing the data points
-- kai chang wrote a library to chunk the rendering: https://github.com/biovisualize/render-slicer
+- [kai chang](https://twitter.com/syntagmatic) wrote a library to chunk the rendering: https://github.com/biovisualize/render-slicer
 - another library for loading data in chunks: http://papaparse.com/
 
 what is WebGL and why is it fast?
@@ -32,7 +32,7 @@ you can manipulate the data to reduce the number of data points
 - smoothing
 - slicing
 
-Hadley Wickham wrote a great paper on binning data. (link tbd)
+[Hadley Wickham](https://twitter.com/hadleywickham) wrote a great paper on binning data. (link tbd)
 
 
 ---
