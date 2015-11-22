@@ -20,10 +20,10 @@ Let's capture our learnings, discussions and shared resources here for future us
 
 ### Session 4
 [A - So you want to do vis for a living?](https://github.com/visfest/topics2015/wiki/Session-4A:-So-you-want-to-do-vis-for-a-living%3F)  
-[B - TITLE HERE](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[B - Testing D3](https://github.com/visfest/topics2015/wiki/Session-4B:-Testing-D3)  
 [C - Force in a box](https://github.com/visfest/topics2015/wiki/Force-in-a-box)    
 
 ### Session 5
 [A - WebGL](https://github.com/visfest/topics2015/wiki/Session-5A:-WebGL)  
-[B - Storytelling with Data Viz](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
-[C - Creating Data Products](https://github.com/visfest/topics2015/wiki/Session-1A:-Awesome-Session)  
+[B - Storytelling with Data Viz](https://github.com/visfest/topics2015/wiki/Session-5B:-storytelling-with-data-viz)  
+[C - Creating Data Products](https://github.com/visfest/topics2015/wiki/Session-5C:-Creating-data-products)  
