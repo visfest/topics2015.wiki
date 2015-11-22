@@ -32,7 +32,7 @@ you can manipulate the data to reduce the number of data points
 - smoothing
 - slicing
 
-[Hadley Wickham](https://twitter.com/hadleywickham) wrote a great paper on binning data. (link tbd)
+[Hadley Wickham](https://twitter.com/hadleywickham) wrote a [great paper](http://vita.had.co.nz/papers/bigvis.pdf) on binning data.
 
 
 ---
