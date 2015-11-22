@@ -13,3 +13,7 @@ Pixi.js is a very simple and powerful multi-target renderer for WebGL with a can
 Processing (the Java version) has a very simple API for building quick 3D graphics on OpenGL https://processing.org/ it can also be compiled for Android. The community is working on a rewrite of the js version called p5.js http://p5js.org/ that will have the 3D API too at some point. So learning Processing could be a good investment.
 
 Mapbox.gl is a very nice map framework using WebGL for tiles and features. https://www.mapbox.com/blog/mapbox-gl/
+
+Superconductor is an awesome library using WebCL for general computing on GPU http://superconductor.github.io/superconductor/ But WebCL doesn't work in the browser yet.
+
+about:tracing for profiling in the browser
