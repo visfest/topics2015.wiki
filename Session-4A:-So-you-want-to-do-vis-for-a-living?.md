@@ -22,7 +22,7 @@
 + Functional programming is a cross section of math and CS
 + Tamara: Design study methodology - how can you efficiently transfer information between a domain expert and a vis designer.
 + Micah: Typical week working in vis - debugging, getting feedback from UI designers, reserve time to look at other vis projects to see the breadth of what has been done,
-+ John from Albuquerque National Lab: a lot of time is spent guessing what a customer wants, communication is highly important.  Budget can dictate how much ability you have to try different things.
++ John from [Lawrence Berkeley National Lab](http://www.lbl.gov/): a lot of time is spent guessing what a customer wants, communication is highly important.  Budget can dictate how much ability you have to try different things.
 
 ## Resources
 
