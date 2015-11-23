@@ -1,5 +1,7 @@
 # D3-v4 (modular)
 
+A write-up of the session: [Let’s Make a (D3) Plugin](http://bost.ocks.org/mike/d3-plugin/).
+
 ## Notes 
 
 The upcoming release of D3 Version 4 will be a major new release, and will not be backward compatible with prior releases.
