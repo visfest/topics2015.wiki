@@ -2,7 +2,7 @@
 
 ## Notes 
 
-Version 4 is a major new release, and is not backward compatible with prior releases.
+The upcoming release of D3 Version 4 will be a major new release, and will not be backward compatible with prior releases.
 
 ### Why modules?
 * currently d3 is monolithic
