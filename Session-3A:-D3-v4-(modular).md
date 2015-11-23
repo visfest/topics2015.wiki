@@ -2,7 +2,7 @@
 
 ## Notes 
 
-Version 3.4 is a major new release, and is not backward compatible with prior releases.
+Version 4 is a major new release, and is not backward compatible with prior releases.
 
 ### Why modules?
 * currently d3 is monolithic
@@ -42,5 +42,3 @@ Because d3.v4 is in a new github repo but may address issues in the mbostock/d3 
 ## Resources
 * [d3 as a github org](https://github.com/d3): self-contained and independent modules
 * [rollup.js](http://rollupjs.org/)
-
-## Outcomes
