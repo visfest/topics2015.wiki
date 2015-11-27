@@ -8,7 +8,7 @@ Interesting ways to show data: visualization built onto character models in the 
 * Isomorphic map layouts - [Bus bunching](http://setosa.io/bus/)
 
 ---
-... Kai speaking...
+... [Kai](https://twitter.com/syntagmatic) speaking...
 
 * [Kerbal Space Program](https://kerbalspaceprogram.com/en/)
 * [satellite.js](https://github.com/shashwatak/satellite-js)
@@ -31,7 +31,7 @@ The role of "flow": (1) skills vs challenge match, (2) clear goals & immediate f
 
 What's the border between simulation (peers?) & game (teaching?).  What's the border: ability to compete?  Clear goals?  Share your score - know how far you're doing.  Can still be social just by having a high score or range of scores.  Measuring your progress.
 
-Lewis shows example of templating from bus-bunching, so you can start with a great illustration & incorporate that. 
+[Lewis](https://twitter.com/lewislehe) shows example of templating from bus-bunching, so you can start with a great illustration & incorporate that. 
 
 Teaching being recategorized as a social thing. D3 as a primordial tool for that.
 
@@ -45,7 +45,7 @@ Many games - very defined goal.  Minecraft & Sims where the goal is undefined.
 
 Do you experience the game, or you watch others play? 
 
-Augmenting user interfaces -> give you a view of the state of the game. "If the view makes you better at Starcraft, it's got to be good".  League of Legends example from Kai.  Map control is critical to that game. Visualizations can guide game decisions. 
+Augmenting user interfaces -> give you a view of the state of the game. "If the view makes you better at Starcraft, it's got to be good".  League of Legends example from [Kai](https://twitter.com/syntagmatic).  Map control is critical to that game. Visualizations can guide game decisions. 
 
 ![League of Legends Position Heatmap](http://41.media.tumblr.com/22d97cc36711dd6023b2c966b794c936/tumblr_nheob0OO8s1u63bxgo1_500.png)
 
