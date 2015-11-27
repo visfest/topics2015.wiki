@@ -5,7 +5,7 @@ https://github.com/visfest/topics2015/issues/25
 [Chiasm Project](https://github.com/chiasm-project/chiasm): an open source initiative to make it easier to declare visualizations with reusable components.  
 Configuration drives a lot of the parameters that we usually hard-code in d3 examples.
 
-#### What's the difference between this and projects like Vega and Highcharts?  
+#### What's the difference between this and projects like [Vega](http://vega.github.io/vega/) and [Highcharts](http://www.highcharts.com/)?  
 It is similar in spirit, but the focus of Chiasm is on interaction, linking charts together which is not practical with those projects.
 #### How painful is it to dig in and make something custom? (a lot of packaged frameworks work great for whatever designed purpose, but are hard to force into an unanticipated use case)  
 Making a Chiasm component is not too difficult, especially if starting from an existing d3 block. You can use other web technologies like Leaflet [in this example](http://bl.ocks.org/curran/a479b91bba14d633487e)
