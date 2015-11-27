@@ -19,7 +19,7 @@ Example: in the kindle you can see the most popular highlighted sections in the 
 
 With D3 - bind an annotation to a visual element or data point.  Or bind to a state (but how do you define that).  Or - this is the grid, and annotation shows up here.
 
-Great talk by Adam Pierce at Bloomberg (not sure if recorded). Render visualization as SVG, go to illustrator, add annotation exactly where they want it, then put back in. 
+Great [talk](https://github.com/1wheel/talks) by [Adam Pierce](https://twitter.com/adamrpearce) at Bloomberg (not sure if recorded). Render visualization as SVG, go to illustrator, add annotation exactly where they want it, then put back in. 
 
 Annotation as a challenge around getting the right collaboration between automation & humans. 
 
