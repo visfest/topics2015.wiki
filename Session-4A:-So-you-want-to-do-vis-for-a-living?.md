@@ -15,7 +15,7 @@
 + Where can domain knowledge be important - usually a vis expert needs to find those people to find what they need.
 
 ## Continued Thoughts
-+ [Micah](https://twitter.com/micahstubbs) from [Adatao](http://adatao.com/): practice instead of training - creating blocks, small examples are useful to build skills.  keep making examples - how do you start?  take a visualization and swap the dataset.
++ [Micah](https://twitter.com/micahstubbs) from [Adatao](http://adatao.com/): practice instead of training - creating blocks, small examples are useful to build skills.  keep making examples - how do you start?  take a [visualization](http://bl.ocks.org/micahstubbs/c248e13bf367f56baf84) and [swap the dataset](http://bl.ocks.org/micahstubbs/29b4fd2f1ed6ed68a81e).
 + Open data initiatives can provide interesting datasets to motivate yourself.
 + Meetups can be useful for feedback on work, show and tell.  Share work on twitter.  D3 slack group, post what you are working on.
 + What flavor of math do you need?  All math becomes useful, geometry, trig, statistics.  Calculus of continuous space.  Pick what you care about.
