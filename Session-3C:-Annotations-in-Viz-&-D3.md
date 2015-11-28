@@ -27,8 +27,10 @@ Showing you what others have done, could be interesting. In the pixel space... o
 
 You draw it - show others have same misconceptions as you (or different).
 
-[Veritasium example](https://www.youtube.com/watch?v=eVtCO84MDj8) mentioned by [[zan](https://twitter.com/zanstrong) [to do: post explanation] 
+[Veritasium example](https://www.youtube.com/watch?v=eVtCO84MDj8) mentioned by [zan](https://twitter.com/zanstrong) [to do: post explanation] 
+
 [PhD Thesis on Designing Effective Multimedia for Physics Education](http://www.physics.usyd.edu.au/super/theses/PhD(Muller).pdf)
+
 [Veratasium YouTube Channel](https://www.youtube.com/user/1veritasium/videos)
 
 Look to things like [Google Maps](https://www.google.com/maps), [Open Street View](http://openstreetview.org/), etc.  What do others do?  
